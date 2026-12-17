@@ -1,142 +1,96 @@
-<!-- Proudly created for Vikrant Thenge's GitHub profile -->
+# Vikrant Thenge
+### Operations Analytics & Performance Leader | Workforce Planning | KPI Governance | Risk & Cost Optimization
 
-<div align="center">
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/vthenge/)
+[![GitHub](https://img.shields.io/badge/GitHub-Projects-black?style=flat&logo=github)](https://github.com/Vikrantthenge)
 
-# 👋 Hi, I'm Vikrant Thenge
+## About Me
 
-### 🎯 Operations Analytics & Performance Leader
+Operations and analytics professional with extensive experience across airline operations, operational performance, workforce planning, and process improvement.
 
-**KPI Governance | Workforce Planning | Operational Excellence | Control Tower Operations**
+I build practical analytics applications that help operations teams monitor KPIs, identify bottlenecks, plan capacity, optimize workforce allocation, and make better operational decisions.
 
-📍 Mumbai, India
+**Areas of focus**
+- Operations performance management and KPI governance
+- Workforce planning, capacity planning, and resource optimization
+- Control tower dashboards and operational intelligence
+- Cost optimization, risk monitoring, and process improvement
+- Data-driven decision support using Python, SQL, Power BI, and Streamlit
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vthenge/)
-[![Portfolio](https://img.shields.io/badge/GitHub-My_Analytics_Apps-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vikrantthenge/Apps)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:vikrantthenge@outlook.com)
+## Featured Projects
 
-![Profile Views](https://komarev.com/ghpvc/?username=Vikrantthenge&label=PROFILE+VIEWS&color=0e75b6&style=flat)
+### 1. InventOpt 2.0 | Inventory & Operations Control Tower
+An operations-focused application for inventory visibility, monitoring, and decision support.
 
-</div>
+- [Live Demo](https://inventopt-control-tower.streamlit.app/)
+- [GitHub Repository](https://github.com/Vikrantthenge/inventopt-control-tower)
 
----
+### 2. Operations Intelligence Control Tower
+A dashboard concept for monitoring operational performance, KPIs, exceptions, and decision-support indicators.
 
-## 👨‍💼 About Me
+- [Live Demo](https://operations-control.streamlit.app/)
+- [GitHub Repository](https://github.com/Vikrantthenge/operations-control-tower)
 
-Operations and decision analytics professional with experience across international airline operations, service delivery, performance management and cross-functional coordination.
+### 3. Capacity & Backlog Planner
+A planning application designed to support workload prioritization, backlog management, capacity decisions, and overtime trade-offs.
 
-My background includes All Nippon Airways (ANA), Garuda Indonesia and Uganda Airlines. I combine operational expertise with business intelligence, forecasting and analytics applications to support practical business decisions.
+- [Live Demo](https://capacity-backlog-planner.streamlit.app/)
+- [GitHub Repository](https://github.com/Vikrantthenge/capacity-backlog-planner)
 
-- 📊 **Focus:** Operations Analytics, KPI Governance and Performance Improvement
-- 👥 **Specialization:** Workforce Planning, Capacity Optimization and Operational Excellence
-- ✈️ **Domain:** Aviation, Airlines, Air Cargo and Logistics
-- 🧰 **Tools:** Excel, Power BI, Python, SQL, Tableau and Streamlit
-- 🎯 **Career interests:** Operations Analytics Manager, Operations Performance Manager and Control Tower Manager
+### 4. CrewOps Workforce Optimization
+An aviation operations application focused on crew availability, workforce allocation, and flight assignment planning.
 
-## 🚀 Featured Projects
+- [Live Demo](https://crew-optimizer.streamlit.app/)
+- [GitHub Repository](https://github.com/Vikrantthenge/crew-optimizer)
 
-### 📦 1. InventOpt 2.0 | Inventory Intelligence Control Tower
+### 5. Ground Turnaround Performance Dashboard
+An aviation performance dashboard for analyzing ground turnaround operations and operational performance indicators.
 
-Demand forecasting, safety stock, two-echelon inventory planning and scenario analysis.
+- [Live Demo](https://ground-turnaround-performance-analysis.streamlit.app/)
+- [GitHub Repository](https://github.com/Vikrantthenge/ground-turnaround-performance-analysis)
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://inventopt-control-tower.streamlit.app/)
-[![Repository](https://img.shields.io/badge/Repository-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vikrantthenge/inventopt-control-tower)
+**Explore the complete portfolio:** [GitHub Apps Repository](https://github.com/Vikrantthenge/Apps)
 
-### 📊 2. Operations Intelligence Control Tower
+## Professional Value
 
-Executive KPI monitoring, SLA performance, capacity analysis and exception management.
+My work focuses on turning operational data into practical decisions involving:
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://operations-control.streamlit.app/)
-[![Repository](https://img.shields.io/badge/Repository-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vikrantthenge/operations-control-tower)
+- Performance monitoring and KPI reporting
+- Workforce and capacity planning
+- Operational risk and exception management
+- Cost and productivity analysis
+- Process improvement and reporting automation
 
-### 📅 3. Capacity & Backlog Planner
+## Technology Stack
 
-Staffing scenarios, backlog reduction, overtime planning and labour cost comparisons.
+**Analytics & Reporting**
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://capacity-backlog-planner.streamlit.app/)
-[![Repository](https://img.shields.io/badge/Repository-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vikrantthenge/capacity-backlog-planner)
-[![Report](https://img.shields.io/badge/Report-PDF-FBBF24?style=for-the-badge&logo=adobeacrobatreader&logoColor=black)](https://github.com/Vikrantthenge/capacity-backlog-planner/blob/main/Capacity_Backlog_Planner.pdf)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
 
-### 👥 4. CrewOps Workforce Optimization
+**Data & Application Development**
 
-Workforce planning, crew allocation, capacity analysis and scheduling scenarios.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://crew-optimizer.streamlit.app/)
-[![Repository](https://img.shields.io/badge/Repository-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vikrantthenge/crew-optimizer)
+## Professional Interests
 
-### ✈️ 5. Ground Turnaround Performance Analytics
+Operations Analytics | Operations Performance Management | Operational Excellence | Workforce Planning | Control Tower Operations | Aviation & Air Cargo | Logistics & Supply Chain
 
-Airline turnaround variance, ground-handler performance and operational SLA analytics.
+## GitHub Statistics
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://ground-turnaround-performance-analysis.streamlit.app/)
-[![Repository](https://img.shields.io/badge/Repository-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vikrantthenge/ground-turnaround-performance-analysis)
+![GitHub Stats](https://github-readme-stats.shion.dev/api?username=Vikrantthenge&show_icons=true&hide_border=true&theme=default)
 
-### 🔎 Explore All Applications
+![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=Vikrantthenge&layout=compact&hide_border=true&theme=default)
 
-[![All Projects](https://img.shields.io/badge/Explore_All_Projects-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vikrantthenge/Apps)
+![GitHub Streak](https://streak-stats.demolab.com/?user=Vikrantthenge&hide_border=true&theme=default)
 
----
+## Connect
 
-## 💻 Tech Stack
-
-**Analytics & Programming**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-
-**Business Intelligence & Applications**
-
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-
-**Data Libraries & Development**
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-## 📈 GitHub Statistics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vikrantthenge&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vikrantthenge&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=Vikrantthenge&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-## 🎯 Professional Interests
-
-- Operations Analytics & Performance Management
-- Workforce and Capacity Planning
-- Operational Excellence and Process Improvement
-- Control Tower and Service Delivery Management
-- Risk, Cost and Vendor Governance
-
-**Preferred industries:** Aviation, airlines, air cargo, logistics, supply chain and large enterprises.
-
-**Preferred locations:** Mumbai, Pune, Bengaluru and remote or hybrid roles across India.
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vthenge/)
-[![GitHub](https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vikrantthenge)
-[![Email](https://img.shields.io/badge/Email-Get_In_Touch-D14836?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:vikrantthenge@outlook.com)
-
-</div>
-
----
-
-*All featured applications are independent portfolio demonstrations using synthetic, public or sample data. Results from simulated scenarios are illustrative and are not presented as employer or client implementations.*
+- **LinkedIn:** [linkedin.com/in/vthenge](https://www.linkedin.com/in/vthenge/)
+- **GitHub:** [github.com/Vikrantthenge](https://github.com/Vikrantthenge)
+- **Portfolio:** [Explore my applications](https://github.com/Vikrantthenge/Apps)
